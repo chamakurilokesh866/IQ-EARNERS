@@ -4,6 +4,8 @@
 
 **Live product:** [iqearners.online](https://iqearners.online) · A WiseNtry product
 
+![IQ Earners live site](https://image.thum.io/get/width/1280/crop/800/https://iqearners.online)
+
 **60 courses · 796 lessons** for UPSC, SSC, Banking, Railways and state exams — plus daily quizzes, live tournaments with published prize pools, mock exams and a leaderboard ranked by score, then time. One-time entry fee of ₹99: pay & join to create your account.
 
 
