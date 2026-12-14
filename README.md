@@ -1,6 +1,10 @@
+![IQ Earners](assets/banner.svg)
+
 # IQ Earners — Skill-Based Quiz & Mock-Exam Platform 🧠
 
-**Live product:** [iqearners.online](https://iqearners.online)
+**Live product:** [iqearners.online](https://iqearners.online) · A WiseNtry product
+
+**60 courses · 796 lessons** for UPSC, SSC, Banking, Railways and state exams — plus daily quizzes, live tournaments with published prize pools, mock exams and a leaderboard ranked by score, then time. One-time entry fee of ₹99: pay & join to create your account.
 
 
 ## The problem
